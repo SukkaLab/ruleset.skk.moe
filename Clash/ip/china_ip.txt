@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Mainland China IPv4 CIDR
-# Last Updated: 2026-12-01T06:28:30.884Z
-# Size: 3882
+# Last Updated: 2026-12-01T14:04:21.646Z
+# Size: 3878
 # License: CC BY-SA 2.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,7 +9,7 @@
 # This file contains data from:
 #   - https://chnroutes2.cdn.skk.moe/chnroutes.txt
 #
-# $content-hash-v1$:6gwBce8-zEdzU5GjZdR657iA6TGIqC3pzac6WWeza0I$
+# $content-hash-v1$:CDHWe_4ZuJymYg4B-MZGisJ2P2J7jlwPRpL6GQrSQZs$
 #########################################
 1.1.8.0/24
 1.2.4.0/24
@@ -1202,7 +1202,6 @@
 103.208.48.0/22
 103.209.112.0/22
 103.209.136.0/22
-103.210.160.0/22
 103.210.170.0/23
 103.211.44.0/22
 103.211.220.0/22
@@ -2512,8 +2511,6 @@
 132.237.134.0/24
 133.226.32.0/20
 134.175.0.0/16
-136.143.186.0/23
-136.143.188.0/22
 138.252.72.0/23
 139.5.60.0/22
 139.9.0.0/18
@@ -3286,7 +3283,6 @@
 203.223.19.0/24
 203.223.20.0/24
 204.77.130.0/24
-204.141.42.0/23
 205.198.19.0/24
 207.57.167.0/24
 207.57.168.0/24
