@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Domestic CDN Domains
-# Last Updated: 2026-12-01T06:28:30.712Z
-# Size: 34
+# Last Updated: 2026-12-02T05:29:18.652Z
+# Size: 35
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,12 +9,13 @@
 # This file contains CDN domains of domestic services that have somewhat optimal performance both in China and abroad.
 # All entries are included in the domestic ruleset as well.
 #
-# $content-hash-v1$:5opPIUeQr_mwsZR-9yP8MlTxA88r82HwBYwiIu49wsU$
+# $content-hash-v1$:Rgs7necAHhWXo1vmnLMMtHa7-aofUbLn-Z3zdAMuP_g$
 #########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,tbcdn.cn
+DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,qhimg.com
 DOMAIN-SUFFIX,qhres.com
