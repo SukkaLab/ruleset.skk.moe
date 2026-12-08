@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-08T07:34:26.757Z
-# Size: 148029
+# Last Updated: 2026-12-08T07:48:19.327Z
+# Size: 147824
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -18,7 +18,7 @@
 #   - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 #   - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 #
-# $content-hash-v1$:hjS703-J0IfCzulEbpEjmTzR8u_H9C_sf90c6eDNuWA$
+# $content-hash-v1$:2I1G8zpuVNh0hsKda2D-rr9XVgBo33-vxHPg8LU_Wiw$
 #########################################
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 +.data
@@ -53584,8 +53584,6 @@ list.z.qingting.fm
 +.load.ssk.kilroy.be
 +.load.sskv2.isic.is
 +.load.sskv2.isic.no
-+.load.stape.frsc.pl
-+.load.stape.monster
 +.load.str.veniso.dk
 +.load.stsv.gafas.es
 +.load.t.allbirds.eu
@@ -64490,11 +64488,6 @@ lcs.dev.surepush.cn
 +.load.stag.fitinn.it
 +.load.stag.fitinn.si
 +.load.stag.fitinn.sk
-+.load.stape.cips.org
-+.load.stape.dim28.ch
-+.load.stape.enedu.pl
-+.load.stape.seca.fit
-+.load.stape.wk12.org
 +.load.stp.gaudzy.com
 +.load.t.bountyos.com
 +.load.t.cevarine.com
@@ -75301,7 +75294,6 @@ justice.fontaine.lol
 +.load.srv.natuggi.com
 +.load.ssa.tameson.org
 +.load.ssapi.spanx.com
-+.load.ssgtm.kiilto.lv
 +.load.ssk.myplanet.dk
 +.load.sskv2.kilroy.is
 +.load.sstr.volkano.ai
@@ -75309,7 +75301,6 @@ justice.fontaine.lol
 +.load.st.kirsch-vs.de
 +.load.st.sourceful.nl
 +.load.stag.petsome.si
-+.load.stape.logbuy.dk
 +.load.stp.b2bware.com
 +.load.strape.biola.hu
 +.load.stsv.brillen.de
@@ -85366,9 +85357,6 @@ impservice.youdao.com
 +.load.ssc.dynezonen.dk
 +.load.ssc.shopdyner.dk
 +.load.ssg.bioactive.pk
-+.load.ssgtm.sortter.ee
-+.load.ssgtm.sortter.fi
-+.load.ssgtm.twheels.ch
 +.load.sst2.goodvibe.ch
 +.load.st.artofdance.nl
 +.load.st.bzenbikes.com
@@ -85378,14 +85366,6 @@ impservice.youdao.com
 +.load.stag.metrapan.si
 +.load.stag.novak-m.com
 +.load.stag.optibase.io
-+.load.stape.bokksu.com
-+.load.stape.esmiley.dk
-+.load.stape.esmiley.no
-+.load.stape.giga.green
-+.load.stape.matchfy.io
-+.load.stape.sofiart.ro
-+.load.stape.viakort.no
-+.load.stape.viakort.se
 +.load.statico.nyxra.io
 +.load.svst.pubandgo.es
 +.load.t.boombet-ar.bet
@@ -94721,14 +94701,6 @@ kgmobilestat.kugou.com
 +.load.st.zwartecross.nl
 +.load.stag.geckohrm.com
 +.load.stap.colourbox.es
-+.load.stape.cacy.com.br
-+.load.stape.flatpay.com
-+.load.stape.haslehus.dk
-+.load.stape.headofai.ai
-+.load.stape.joepahl.com
-+.load.stape.maditai.com
-+.load.stape.nobrelo.com
-+.load.stape.zaplaina.fi
 +.load.static.seolick.me
 +.load.stp.technozom.com
 +.load.sub.dadmindset.de
@@ -102876,24 +102848,6 @@ jswebcollects.kugou.com
 +.load.st.feestfabriek.nl
 +.load.st.mananamanana.eu
 +.load.stags.eversign.com
-+.load.stape.alura.com.br
-+.load.stape.av-studio.si
-+.load.stape.blessmy.life
-+.load.stape.creditro.com
-+.load.stape.eknjizara.rs
-+.load.stape.enkellaan.no
-+.load.stape.hplhusene.dk
-+.load.stape.mollyogmy.dk
-+.load.stape.moonmedia.it
-+.load.stape.noscrubs.com
-+.load.stape.reconomy.com
-+.load.stape.rocktude.com
-+.load.stape.topbanker.es
-+.load.stape.toptutors.dk
-+.load.stape.trygglaan.se
-+.load.stape.vhgstore.com
-+.load.stape.viafinans.no
-+.load.stape.viafinans.se
 +.load.story.storycorp.ca
 +.load.stsv.occhiali24.it
 +.load.svc.davines.com.br
@@ -110207,7 +110161,6 @@ lives.l.ott.video.qq.com
 +.load.srv.quality-sign.co
 +.load.srv.sportinbet.site
 +.load.sse.switzerland.com
-+.load.ssgtm.masterkurs.pl
 +.load.sshu.omnigro.com.ar
 +.load.ssk.kilroytravel.nl
 +.load.sstgtm.lux4u.com.au
@@ -110215,20 +110168,6 @@ lives.l.ott.video.qq.com
 +.load.sstm.arenasport.com
 +.load.st.jobs.appanee.com
 +.load.stag.voilabeauty.hr
-+.load.stape.bo-i-vinge.dk
-+.load.stape.kysu-shop.com
-+.load.stape.luvelozzo.com
-+.load.stape.mollyandmy.de
-+.load.stape.mollyandmy.nl
-+.load.stape.mollyandmy.no
-+.load.stape.mollyandmy.se
-+.load.stape.physiofit.app
-+.load.stape.plusluotto.fi
-+.load.stape.ristofast.com
-+.load.stape.sophya.com.br
-+.load.stape.subsoccer.com
-+.load.stape.uselumnis.com
-+.load.stape.vestenergi.dk
 +.load.studio.studiobim.ch
 +.load.sub.cloudhelden.org
 +.load.svs.april-beauty.be
@@ -116666,9 +116605,6 @@ links.services.disqus.com
 +.load.srv.brain-box.com.au
 +.load.ssa.fraisertools.com
 +.load.ssa.ripartipulito.eu
-+.load.ssgtm.balatoninfo.sk
-+.load.ssgtm.eugfashion.com
-+.load.ssgtm.hdmarketing.hu
 +.load.sskg.hotel-kimen.com
 +.load.ssst2g.aidotours.com
 +.load.sstgtm.eisencheck.at
@@ -116678,16 +116614,6 @@ links.services.disqus.com
 +.load.sstrk.green-acres.hr
 +.load.st.lfidmarketing.com
 +.load.sta.felkodslasare.se
-+.load.stape.aadalshuset.dk
-+.load.stape.damedos.com.br
-+.load.stape.enklarelaan.se
-+.load.stape.esthepower.com
-+.load.stape.gluprocare.com
-+.load.stape.liropremios.me
-+.load.stape.lovshop.com.br
-+.load.stape.marmor-byen.dk
-+.load.stape.p1electric.com
-+.load.stape.sonofit.com.br
 +.load.stats.prettypegs.com
 +.load.sub.mrdprogermany.de
 +.load.svs.april-beauty.com
@@ -122326,7 +122252,6 @@ lives.l.aiseet.atianqi.com
 +.load.somos.alquilerplus.es
 +.load.ssdata.afp-courses.hr
 +.load.ssg.hdoodaltawasl.com
-+.load.ssgtm.cphgrooming.com
 +.load.ssk.flights.kilroy.be
 +.load.ssk.flights.kilroy.dk
 +.load.ssk.flights.kilroy.se
@@ -122335,24 +122260,6 @@ lives.l.aiseet.atianqi.com
 +.load.sstrk.green-acres.com
 +.load.st.carloanfirst.co.uk
 +.load.stags.supremeopti.com
-+.load.stape.agenciarugi.com
-+.load.stape.asmanhas.com.br
-+.load.stape.dozeroaloja.com
-+.load.stape.eng.gaveine.com
-+.load.stape.hireoverseas.io
-+.load.stape.insightz.com.br
-+.load.stape.kbhus-kontor.dk
-+.load.stape.lainapilotti.fi
-+.load.stape.lionchat.com.br
-+.load.stape.neoforce.com.br
-+.load.stape.permanentny.com
-+.load.stape.poppelhusene.dk
-+.load.stape.refinansier.net
-+.load.stape.renovabe.com.br
-+.load.stape.sportstravel.fi
-+.load.stape.stg.hungpham.no
-+.load.stape.trekloeveren.dk
-+.load.stape.wtlegacy.com.br
 +.load.stape2.juno-solar.com
 +.load.stapeio.shopibest.com
 +.load.stats.sefr-online.com
@@ -127066,20 +126973,9 @@ httpdnsmultiapi.meituan.com
 +.load.ssayied.digi360hub.com
 +.load.ssdata.afp-courses.com
 +.load.ssdata.reveryworks.com
-+.load.ssgtm.brynhouseatl.com
 +.load.st.myfinancialcode.com
 +.load.st.siegfriedtieber.com
 +.load.stape-gtm.beautycos.de
-+.load.stape.applebys-have.dk
-+.load.stape.facesteam.com.br
-+.load.stape.funneling.com.br
-+.load.stape.jornadari.com.br
-+.load.stape.koldingaapark.dk
-+.load.stape.lapurapet.com.br
-+.load.stape.lojalinge.com.br
-+.load.stape.meilleurgout.com
-+.load.stape.queststudies.com
-+.load.stape.rubiomonocoat.at
 +.load.stats.statsmydomain.uk
 +.load.stsv.steiner-vision.de
 +.load.stsv.steiner-vision.es
@@ -131222,20 +131118,6 @@ liteapp.developer.xiaomi.com
 +.load.sstrk.green-acres.co.il
 +.load.sstrk.green-acres.co.uk
 +.load.st.masterminds-event.nl
-+.load.stape.alexandreroth.com
-+.load.stape.amarraesai.com.br
-+.load.stape.easyfxtrading.com
-+.load.stape.hkpaperpenink.com
-+.load.stape.likeafenix.com.br
-+.load.stape.littleduck.com.br
-+.load.stape.livrovenca.com.br
-+.load.stape.lojadharma.com.br
-+.load.stape.scarbodini.com.br
-+.load.stape.sifsgadeaabyen.dk
-+.load.stape.stelaprado.com.br
-+.load.stape.styldesign.com.au
-+.load.stape.thaismassa.com.br
-+.load.stape.wisehealth.com.br
 +.load.staped.sanimarketing.de
 +.load.stapeio.anamello.com.br
 +.load.stapeserver.olhi.com.br
@@ -134927,25 +134809,11 @@ impservice.dictapp.youdao.com
 +.load.sr.montessorimission.com
 +.load.srv.verdelimonmuebles.es
 +.load.ss2.littlegreendog.co.nz
-+.load.ssgtm.conscious.partners
-+.load.ssgtm.creatorsbounty.com
-+.load.ssgtm.curreylighting.com
-+.load.ssgtm.moldtconsulting.dk
-+.load.ssgtm.preview.sortter.fi
-+.load.ssgtm.wandkunstdesign.de
 +.load.ssst.uniquelydigital.com
 +.load.sst-nordic.greenpeace.dk
 +.load.sst-nordic.greenpeace.se
 +.load.sst22.ebrahimhendawy.com
 +.load.st.mastersofhardcore.com
-+.load.stape.boddlelearning.com
-+.load.stape.bopaateglholmen.dk
-+.load.stape.cortaegroup.com.br
-+.load.stape.igancheiras.com.br
-+.load.stape.lp.vanstour.com.br
-+.load.stape.paulomerino.com.br
-+.load.stape.sneakerstvatten.se
-+.load.stape.sofanacaixa.com.br
 +.load.stapefacebook.waxoxo.com
 +.load.stgm.corversbiofuels.com
 +.load.stp.sgtautotransport.com
@@ -137558,9 +137426,6 @@ iadmusicmatvideo.music.126.net
 +.load.ssc-eu.psychnetworker.org
 +.load.sscapi.creativehiveco.com
 +.load.ssgt.mylandregistry.co.uk
-+.load.ssgtm.goettigclothing.com
-+.load.ssgtm.inrichdigital.co.za
-+.load.ssgtm.thefishassistant.ca
 +.load.ssicapi.shoesensation.com
 +.load.sskg.dogma-immobilien.com
 +.load.sskv2.education-abroad.no
@@ -137568,14 +137433,6 @@ iadmusicmatvideo.music.126.net
 +.load.st.protectionexpert.co.uk
 +.load.st.test.arafatinzamam.com
 +.load.stape-gtm.beautycos.co.uk
-+.load.stape.califorstyle.com.br
-+.load.stape.complicacoes.com.br
-+.load.stape.executivestride.com
-+.load.stape.motorsporttravel.dk
-+.load.stape.motorsporttravel.fi
-+.load.stape.motorsporttravel.se
-+.load.stape.susanafujita.com.br
-+.load.stape.tatoscredito.com.br
 +.load.stapegtm.aduvetaffair.com
 +.load.stp.kickflipanalytics.com
 +.load.stsv.steiner-vision.co.uk
@@ -139771,19 +139628,9 @@ lcprd2.samsungcloudsolution.net
 +.load.srv.hypedropsneakers.store
 +.load.srv.revolutiondetailing.mx
 +.load.ssc.xn--shopsengetj-pgb.dk
-+.load.ssgtm.schaffhausen-area.ch
 +.load.ssgtmsst.edu.limitless.inc
 +.load.sskg.tickmark-software.com
 +.load.stape-gtm.chrisbeard.coach
-+.load.stape.bopaaamagerstrand.dk
-+.load.stape.fluircomavida.com.br
-+.load.stape.globaltechbrasil.com
-+.load.stape.ladiesfitness.com.br
-+.load.stape.lowstresstrading.com
-+.load.stape.motorsporttravel.com
-+.load.stape.negocier-mutuelle.fr
-+.load.stape.seb.mindshape-web.de
-+.load.stape.viviansampaio.com.br
 +.load.stgtm.eventdecordirect.com
 +.load.sub.social-media-campus.de
 +.load.surprise.kerstpakketten.nl
@@ -141611,16 +141458,6 @@ line3-h5-mobile-api.biligame.com
 +.load.sporringserver.superwood.nl
 +.load.srv.capitandelmarketing.com
 +.load.ssc-eu.halfmoonseminars.org
-+.load.ssgtm.leadidentitycheck.com
-+.load.ssgtm.tvlicenceportal.co.uk
-+.load.stape.allbiomacademyead.com
-+.load.stape.araizdasolucao.com.br
-+.load.stape.autobedrijflaarman.nl
-+.load.stape.bradentonbuilding.com
-+.load.stape.carteirasegura.com.br
-+.load.stape.ecoflamegarden.com.br
-+.load.stape.islakitecenter.com.br
-+.load.stape.xn--sterlunden-zcb.dk
 +.load.str.stranzinger-logistik.at
 +.load.str.xn--maksrengring-2jb.dk
 +.load.sub.aussiestressfree.com.au
@@ -143016,13 +142853,6 @@ diagnostics.support.microsoft.com
 +.load.sswp.sellhousenowforcash.com
 +.load.st.bela.viradatiktokshop.com
 +.load.st.musicinspiredbynature.com
-+.load.stape.acarolinecastro.com.br
-+.load.stape.agrotechcredito.com.br
-+.load.stape.crespoadvocacia.adv.br
-+.load.stape.galeriadobikini.com.br
-+.load.stape.gentenetworking.com.br
-+.load.stape.sinopsyseditora.com.br
-+.load.stape.soundfabrik-bamberg.de
 +.load.stats.traditiondesvosges.com
 +.load.tagging.toeleveringonline.nl
 +.load.testgarn.garnspecialisten.se
@@ -144182,16 +144012,7 @@ hwpub-s01-drcn.cloud.dbankcloud.cn
 +.load.side.hotellevantericcione.com
 +.load.sono-sst.pauloaquinoeu.com.br
 +.load.spessu.kodinlaatusaneeraus.fi
-+.load.ssgtm.ballersclubhouse.com.au
 +.load.stape-sgtm.standupamerica.com
-+.load.stape.driellecastelani.com.br
-+.load.stape.kvaegtorvet-slagelse.dk
-+.load.stape.lp.guiainglesabordo.com
-+.load.stape.orofacialessence.com.br
-+.load.stape.reconectaoficial.com.br
-+.load.stape.salvatorefashion.com.br
-+.load.stape.synapsecriativos.com.br
-+.load.stape.xn--birkeskrnten-edb.dk
 +.load.sussgo.schoolofphilosophy.org
 +.load.todeye.sascsitecameras.com.au
 +.load.tr.dataengineerinterviews.com
@@ -145003,12 +144824,6 @@ eaus2watcab02.blob.core.windows.net
 +.load.sstk.meilleur-libre-passage.ch
 +.load.staging-sst.onthestage.tickets
 +.load.stape-gtm.creativemalaysia.com
-+.load.stape.concursadanasaude.com.br
-+.load.stape.draingridcarvalho.com.br
-+.load.stape.lyonsvipexecutivo.com.br
-+.load.stape.mestredasemissoes.com.br
-+.load.stape.rhkcmedicalclinic.com.br
-+.load.stape.soundfabrik-wuerzburg.de
 +.load.sts.livrariadopsicologo.com.br
 +.load.tagging.business-celebrity.com
 +.load.track.brookvaleballoons.com.au
@@ -145734,14 +145549,6 @@ cdn-ads.oss-cn-shanghai.aliyuncs.com
 +.load.serverside.mueblesstage.mavi.mx
 +.load.serverstp.palpitespremiados.com
 +.load.servidor.comuniquecursos.com.br
-+.load.ssgtm.seagulllightinglights.com
-+.load.stape.denhvidebyaugustenborg.dk
-+.load.stape.engrosrengoringsmidler.dk
-+.load.stape.lethsminde-lejeboliger.dk
-+.load.stape.livraison-confinement.com
-+.load.stape.proof-reading-service.com
-+.load.stape.robertapasqualatto.com.br
-+.load.stape.smartnurse.empresa-br.com
 +.load.stapeapi.clubedosprodutores.com
 +.load.strawberry.fitness-chefsache.de
 +.load.track.laptoplifestylelawyer.com
@@ -146262,11 +146069,6 @@ apd-pcdnwxlogin.teg.tencent-cloud.net
 +.load.serverside.ateliedapritty.com.br
 +.load.serverside.dinoexperiencepark.nl
 +.load.servidor.paaspocosartesianos.com
-+.load.stape.andersonrodriguescp.com.br
-+.load.stape.barbeariacavalcante.com.br
-+.load.stape.mecanicadasfinancas.com.br
-+.load.stape.resilienzaindustria.com.br
-+.load.stape.vimmerbyvej-lejeboliger.dk
 +.load.tagmgr.businessplanofaction.info
 +.load.track.eternalgreenlandscaping.ca
 +.load.tracker.base.institutofsc.com.br
@@ -146675,7 +146477,6 @@ httpdns-browser.platform.dbankcloud.cn
 +.load.serverside.emmasdavisartist.co.uk
 +.load.serverstape.adriananatalli.com.br
 +.load.sgtm-staging.jobs.1800gotjunk.com
-+.load.stape.professorgeankonrath.com.br
 +.load.track.healthlifes-fredfunnel.shop
 +.load.track.retailapplianceparts.com.au
 +.lp.dmillersb.journeyusshared.adobe.com
@@ -147032,8 +146833,6 @@ marketplacestats.service.spaceship.com
 +.load.server.consulta.laquaodonto.com.br
 +.load.sgtm-setup.triocoachingacademy.com
 +.load.st.successfultradingperformance.ca
-+.load.stape.flaviacoppiopsicanalista.com
-+.load.stape.terapeutaderesultados.com.br
 +.load.stapedevocional.manualdohabito.com
 +.load.switzerlandd.yourplaceineurope.com
 +.load.track.bcfirstnationsautofinance.ca
@@ -147447,7 +147246,6 @@ a460.cell.phone.ringtone.samsung.sms13.de
 +.load.server.seusprodutosnainternet.com.br
 +.load.server.voceinvestidorcompleto.com.br
 +.load.servidor.nogueirajinadvogados.com.br
-+.load.stape.lysbrolysningen-lejeboliger.dk
 +.lp.dmillersbdev.journeyusshared.adobe.com
 +.lp.lesmenuires-stmartin-domaineskiable.fr
 +.lp.owarnersbdev.journeyusshared.adobe.com
@@ -147579,7 +147377,6 @@ adstore-index-1252524079.file.myqcloud.com
 +.load.propmetrics.montereypropertiesnyc.com
 +.load.realestate.futurelegacyrealestate.com
 +.load.ssc-us.innovationsinpsychotherapy.com
-+.load.stape.clinicavinculosfortaleza.com.br
 +.load.sundor.loans.platformfinancial.com.au
 +.load.yerbalist.thechurchofpsychedelics.com
 +.marketing.superiorrecreationalproducts.com
@@ -147689,7 +147486,6 @@ ykugc.cp31.ott.cibntv.net.302.myalicdn.com
 +.load.server.casadaspedrasbrasileiras.com.br
 +.load.server.theblindman.shadeprodigital.com
 +.load.serverside.credilana.mueblesamerica.mx
-+.load.ssgtm.handelsregisterauszug-service.de
 +.load.supplements.gesundheit-im-blick.online
 +.load.tagging.compagnie-anglaise-des-thes.fr
 +.lp.jkowalskisbdev.journeyusshared.adobe.com
@@ -147918,7 +147714,6 @@ weather-community-drcn.weather.dbankcloud.cn
 +.edge.envios.santander.com.mx.cname.cjm.adobe.com
 +.gtm.dracarolinelopesfisioterapiaequiropraxia.pro
 +.gx-target-experiments-frontend-api.gx.nvidia.com
-+.load.stape.entrevistadorexpert.psicintialima.com
 +.oracle-netsuite-com-796203850.p04.elqsandbox.com
 +.origin.www.images.2.forms.healthcare.philips.com
 +.proxy.telemetry.us-ashburn-1.oci.oraclecloud.com
