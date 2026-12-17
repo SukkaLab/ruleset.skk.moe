@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (BILIBILI)
-# Last Updated: 2026-11-30T09:44:05.975Z
-# Size: 17
+# Last Updated: 2026-12-17T15:29:00.525Z
+# Size: 16
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -10,9 +10,8 @@
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:XXNgPKY9bQVn069YvOPeZ14uyi1ATkj9oRfJodLZa8I$
+# $content-hash-v1$:uq7AqrKxsgL87GqbF8MdSkHz-hlxIlL9vDc7wJ5Was8$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,acg.tv
 DOMAIN,b23.tv
 DOMAIN-SUFFIX,biliapi.com

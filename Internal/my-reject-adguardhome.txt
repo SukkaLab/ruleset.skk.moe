@@ -1,10 +1,10 @@
 ! Title: Sukka's Ruleset - AdGuardHome Blocklist for Myself (Sukka)
-! Last modified: Sun, 25 Oct 2026 13:45:24 GMT
+! Last modified: Thu, 17 Dec 2026 15:29:07 GMT
 ! Expires: 6 hours
 ! License: https://github.com/SukkaW/Surge/blob/master/LICENSE
 ! Homepage: https://github.com/SukkaW/Surge
 ! Description: 
-! $content-hash-v1$:6XVm_o7wd_2rx5NO8JhEBkapubUOydTp0g4v9jljzvo$
+! $content-hash-v1$:qrRcMJqbwNM8-QkwXbsTw8M511lfIBTSRImXwfbO4IY$
 !
 ||pipi.cn^
 ||ule.com^
@@ -50,8 +50,8 @@
 ||video-zb.cloudvideocdn.taobao.com^
 |locationhistoryaggregates-pa.googleapis.com^
 |locationhistoryplacedetails-pa.googleapis.com^
-/bahoom/
+/-fin\.meituan\.com/
 /-flv\.meituan\.net/
 /-live\.meituan\.net/
-/-fin\.meituan\.com/
+/bahoom/
 ! EOF

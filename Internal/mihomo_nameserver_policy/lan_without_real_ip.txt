@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (LAN_WITHOUT_REAL_IP)
-# Last Updated: 2026-11-30T09:44:05.976Z
-# Size: 45
+# Last Updated: 2026-12-17T15:29:00.527Z
+# Size: 44
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -10,9 +10,8 @@
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:240yZ_EzMvkiis4oBvcj_dcFOB2091xD84OHXaUSrp8$
+# $content-hash-v1$:91fCO9E22ADJS1ByZbCxyfqOFXt_ZryQeYwCDD_7Sp4$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,home
 DOMAIN,unifi
 DOMAIN-SUFFIX,router

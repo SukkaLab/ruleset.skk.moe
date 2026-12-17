@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Anti Bogus Domain
-# Last Updated: 2026-12-13T06:50:18.315Z
-# Size: 766
+# Last Updated: 2026-12-17T15:29:07.038Z
+# Size: 765
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -34,9 +34,8 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:oN-N9Ii-BevWwF_Pygxek9iiTlrlZZdQU8RX43qwh6M$
+# $content-hash-v1$:GKHrtq058VK03eLy0B8ufm_YXAMZhKot6cE3XQPdMlw$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,10.72.25.0/24,no-resolve
 IP-CIDR,39.107.15.115/32,no-resolve
 IP-CIDR,47.89.59.182/32,no-resolve
@@ -800,6 +799,6 @@ IP-CIDR,222.221.5.204/32
 IP-CIDR,222.221.5.252/31
 IP-CIDR,223.29.226.200/32
 IP-CIDR,223.82.248.117/32
-IP-CIDR6,2001:240:bb5f:1980:0:1:80b:ad00/128
-IP-CIDR6,2001:240:bb46:8267:0:1:dae1:f840/128
+IP-CIDR6,2001:240:bb46:8267::1:dae1:f840/128
+IP-CIDR6,2001:240:bb5f:1980::1:80b:ad00/128
 ################## EOF ##################

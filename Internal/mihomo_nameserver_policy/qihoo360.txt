@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (QIHOO360)
-# Last Updated: 2026-11-30T09:44:05.976Z
-# Size: 22
+# Last Updated: 2026-12-17T15:29:00.526Z
+# Size: 21
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -10,9 +10,8 @@
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:j_ZY5aX8rFOV91GLh-iIct9sTBzZ8wLrqKmFQ6t_3Cs$
+# $content-hash-v1$:_lZgz0WSjMD8FDMBPuiRkcmUSRt3lEKJWMG381zY-Ko$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,360.cn
 DOMAIN-SUFFIX,so.com
 DOMAIN-SUFFIX,360.com

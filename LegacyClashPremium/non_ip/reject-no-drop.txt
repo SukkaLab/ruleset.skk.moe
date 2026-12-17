@@ -1,16 +1,15 @@
 #########################################
 # Sukka's Ruleset - Reject No Drop
-# Last Updated: 2026-12-04T10:54:50.817Z
-# Size: 44
+# Last Updated: 2026-12-17T15:29:00.442Z
+# Size: 43
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file This file contains rules for domain should be used with REJECT-NO-DROP policy.
 #
-# $content-hash-v1$:PUB_-zXdUTFadWotCpDA5JgzirdlxZCMiTXIaoE6itg$
+# $content-hash-v1$:Q35P4H_LdoEhosFP_fRJ_1hXiFy7dFIB_DU4r5UeHdw$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,bvmlt.top
 DOMAIN-SUFFIX,gjfzpt.cn
 DOMAIN-SUFFIX,p2cdn.com
@@ -52,6 +51,6 @@ DOMAIN,livewebbs2pcdn.msstatic.com
 DOMAIN,qn-cdnfile1pcdn.msstatic.com
 DOMAIN,upos-sz-302kodo.bilivideo.com
 DOMAIN,upos-sz-302ppio.bilivideo.com
-DOMAIN-KEYWORD,-p2p.pull.yximgs.com
 DOMAIN-KEYWORD,-p2p-v2.pull.yximgs.com
+DOMAIN-KEYWORD,-p2p.pull.yximgs.com
 ################## EOF ##################

@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (BAIDU)
-# Last Updated: 2026-11-30T09:44:05.975Z
-# Size: 31
+# Last Updated: 2026-12-17T15:29:00.526Z
+# Size: 30
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -10,9 +10,8 @@
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:cFnKYZzOefftzq5gFWzOevTLXzcC8m6Q_rtxMC_2pMk$
+# $content-hash-v1$:sS2_vaUMuZV-jbRz3H9ZVkjuOld9h4i2URJBgDiuXOI$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,dwz.cn
 DOMAIN-SUFFIX,baidu.cn
