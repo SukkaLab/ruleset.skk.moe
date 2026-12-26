@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (TENCENT)
-# Last Updated: 2026-12-23T08:22:26.185Z
-# Size: 50
+# Last Updated: 2026-12-26T15:53:13.288Z
+# Size: 51
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -10,12 +10,14 @@
 # is similar to the RULE-SET referenced by sukka_local_dns_mapping.sgmodule.
 # Do not use this file in your Rule section, all entries are included in non_ip/domestic.conf already.
 #
-# $content-hash-v1$:74T_e9PckIkV94M4JwVeXxC5zfSIDuyIAhsewbvQWOE$
+# $content-hash-v1$:6cfF2ih0e976fbB8Jrqr0XAdTQWfykgh64_479gEnK0$
 #########################################
 DOMAIN-SUFFIX,qq.com
 DOMAIN,url.cn
+DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,cnb.cool
 DOMAIN-SUFFIX,gtimg.cn
+DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,sogo.com
 DOMAIN-SUFFIX,soso.com
 DOMAIN-SUFFIX,cdn-go.cn
@@ -54,7 +56,6 @@ DOMAIN-SUFFIX,wegame.com.cn
 DOMAIN-SUFFIX,wxlivecdn.com
 DOMAIN-SUFFIX,tencent.com.cn
 DOMAIN-SUFFIX,wegameplus.com
-DOMAIN,mpvideo.qpic.cn
 DOMAIN-SUFFIX,tencent-cloud.cn
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,weixinbridge.com
