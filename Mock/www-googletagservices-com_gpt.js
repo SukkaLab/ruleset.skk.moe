@@ -7,10 +7,8 @@
         }
     }
     function GoogleTagServicesGpt(source) {
-        var slots = new Map;
         var slotsById = new Map;
         var slotsPerPath = new Map;
-        var slotCreatives = new Map;
         var eventCallbacks = new Map;
         var gTargeting = new Map;
         var addEventListener = function addEventListener(name, listener) {
@@ -26,19 +24,29 @@
             }
             return false;
         };
+        var callListeners = function callListeners(name, getEvent) {
+            var listeners = Array.from(eventCallbacks.get(name) || []);
+            var _loop = function _loop() {
+                var listener = listeners[i];
+                runProtected((function() {
+                    return listener(getEvent());
+                }), []);
+            };
+            for (var i = 0; i < listeners.length; i += 1) {
+                _loop();
+            }
+        };
         var fireSlotEvent = function fireSlotEvent(name, slot) {
             return new Promise((function(resolve) {
                 requestAnimationFrame((function() {
                     var size = [ 0, 0 ];
-                    var callbacksSet = eventCallbacks.get(name) || [];
-                    var callbackArray = Array.from(callbacksSet);
-                    for (var i = 0; i < callbackArray.length; i += 1) {
-                        callbackArray[i]({
+                    callListeners(name, (function() {
+                        return {
                             isEmpty: true,
                             size: size,
                             slot: slot
-                        });
-                    }
+                        };
+                    }));
                     resolve();
                 }));
             }));
@@ -173,7 +181,6 @@
                     }
                 },
                 defineSizeMapping(mapping) {
-                    slotCreatives.set(optDiv, mapping);
                     return this;
                 },
                 get: function get(k) {
@@ -307,9 +314,117 @@
                     return slot;
                 }
             };
-            slots.set(adUnitPath, slot);
             slotsById.set(optDiv, slot);
-            slotCreatives.set(optDiv, creatives);
+            return slot;
+        };
+        var REWARDED = 4;
+        var DEFAULT_REWARD_DELAY = 5e3;
+        var getRewardDelay = function getRewardDelay() {
+            try {
+                var {rewardDelayMs: rewardDelayMs} = window.googletag;
+                if (Number.isFinite(rewardDelayMs) && rewardDelayMs >= 0) {
+                    return rewardDelayMs;
+                }
+            } catch (e) {}
+            return DEFAULT_REWARD_DELAY;
+        };
+        var getOwnDataValue = function getOwnDataValue(object, key) {
+            var descriptor = Object.getOwnPropertyDescriptor(object, key);
+            var valueDescriptor = descriptor ? Object.getOwnPropertyDescriptor(descriptor, "value") : undefined;
+            return valueDescriptor ? valueDescriptor.value : undefined;
+        };
+        var getRewardPayload = function getRewardPayload() {
+            try {
+                var {rewardPayload: rewardPayload} = window.googletag;
+                if (typeof rewardPayload === "object" && rewardPayload !== null && !Array.isArray(rewardPayload)) {
+                    var type = getOwnDataValue(rewardPayload, "type");
+                    var amount = getOwnDataValue(rewardPayload, "amount");
+                    if (typeof type === "string" && Number.isFinite(amount)) {
+                        return {
+                            type: type,
+                            amount: amount
+                        };
+                    }
+                }
+            } catch (e) {}
+            return null;
+        };
+        var rewardedSlots = new Map;
+        var startRewardedFlow = function startRewardedFlow(slot) {
+            rewardedSlots.set(slot, "started");
+            var fireIfNotDestroyed = function fireIfNotDestroyed(name, createEvent) {
+                if (!rewardedSlots.has(slot)) {
+                    return;
+                }
+                var event = createEvent();
+                if (rewardedSlots.has(slot)) {
+                    callListeners(name, (function() {
+                        return event;
+                    }));
+                }
+            };
+            var isVisible = false;
+            var readyEvent = {
+                slot: slot,
+                makeRewardedVisible: function makeRewardedVisible() {
+                    if (isVisible || !rewardedSlots.has(slot)) {
+                        return false;
+                    }
+                    isVisible = true;
+                    setTimeout((function() {
+                        fireIfNotDestroyed("rewardedSlotGranted", (function() {
+                            return {
+                                slot: slot,
+                                payload: getRewardPayload()
+                            };
+                        }));
+                        fireIfNotDestroyed("rewardedSlotVideoCompleted", (function() {
+                            return {
+                                slot: slot
+                            };
+                        }));
+                        fireIfNotDestroyed("rewardedSlotClosed", (function() {
+                            return {
+                                slot: slot
+                            };
+                        }));
+                    }), getRewardDelay());
+                    return true;
+                }
+            };
+            var fireReady = function fireReady() {
+                setTimeout((function() {
+                    fireIfNotDestroyed("rewardedSlotReady", (function() {
+                        return readyEvent;
+                    }));
+                }), 0);
+            };
+            if (document.readyState === "loading") {
+                document.addEventListener("DOMContentLoaded", fireReady, {
+                    once: true
+                });
+            } else {
+                fireReady();
+            }
+        };
+        var defineOutOfPageSlot = function defineOutOfPageSlot(adUnitPath, divOrFormat) {
+            if (typeof adUnitPath !== "string" || adUnitPath === "") {
+                return null;
+            }
+            var isRewarded = divOrFormat === REWARDED;
+            var divId = divOrFormat;
+            if (divOrFormat === undefined || divOrFormat === null || divOrFormat === "" || isRewarded) {
+                divId = `gpt_unit_${adUnitPath}_${slotsPerPath.get(adUnitPath) || 0}`;
+            } else if (typeof divOrFormat !== "string") {
+                return null;
+            }
+            if (slotsById.has(divId)) {
+                return null;
+            }
+            var slot = defineSlot(adUnitPath, 0, divId);
+            if (isRewarded) {
+                rewardedSlots.set(slot, "defined");
+            }
             return slot;
         };
         var initialLoadDisabled = false;
@@ -350,7 +465,13 @@
             isInitialLoadDisabled: function isInitialLoadDisabled() {
                 return initialLoadDisabled;
             },
-            refresh: noopFunc,
+            refresh(slotsToRefresh) {
+                rewardedSlots.forEach((function(state, slot) {
+                    if (state === "held" && (!Array.isArray(slotsToRefresh) || slotsToRefresh.includes(slot))) {
+                        startRewardedFlow(slot);
+                    }
+                }));
+            },
             set: noopThis,
             setCategoryExclusion: noopThis,
             setCentering: noopFunc,
@@ -367,10 +488,30 @@
             updateCorrelator: noopFunc
         };
         var config = {};
+        var createEnum = function createEnum(names) {
+            var result = {};
+            var keys = Object.keys(names);
+            for (var i = 0; i < keys.length; i += 1) {
+                var key = keys[i];
+                result[key] = names[key];
+                result[names[key]] = key;
+            }
+            return result;
+        };
         var {googletag: googletag = {}} = window;
         var {cmd: cmd = []} = googletag;
+        var OWNER_KEY = "googletagOwner";
+        var ownerRecord = cmd ? Object.getOwnPropertyDescriptor(cmd, OWNER_KEY) : undefined;
+        if (ownerRecord && ownerRecord.value === googletag) {
+            hit(source);
+            return;
+        }
+        googletag._loaded_ = true;
         googletag.apiReady = true;
         googletag.cmd = [];
+        Object.defineProperty(googletag.cmd, OWNER_KEY, {
+            value: googletag
+        });
         googletag.cmd.push = function(a) {
             try {
                 a();
@@ -383,25 +524,73 @@
         googletag.content = function() {
             return contentService;
         };
-        googletag.defineOutOfPageSlot = defineSlot;
+        googletag.defineOutOfPageSlot = defineOutOfPageSlot;
         googletag.defineSlot = defineSlot;
-        googletag.destroySlots = function() {
-            slots.clear();
-            slotsById.clear();
+        googletag.destroySlots = function(slotsToDestroy) {
+            if (!Array.isArray(slotsToDestroy)) {
+                slotsById.clear();
+                rewardedSlots.clear();
+                return;
+            }
+            slotsById.forEach((function(slot, id) {
+                if (slotsToDestroy.includes(slot)) {
+                    slotsById.delete(id);
+                    rewardedSlots.delete(slot);
+                }
+            }));
         };
         googletag.disablePublisherConsole = noopFunc;
         googletag.display = function(arg) {
+            var isElement = arg instanceof Element || (arg === null || arg === void 0 ? void 0 : arg.nodeType) === 1 && document.getElementById(arg.id) === arg;
+            var isSlot = !isElement && !!(arg !== null && arg !== void 0 && arg.getSlotElementId);
             var id;
-            if (arg !== null && arg !== void 0 && arg.getSlotElementId) {
+            if (isSlot) {
                 id = arg.getSlotElementId();
             } else if (arg !== null && arg !== void 0 && arg.nodeType) {
                 id = arg.id;
             } else {
                 id = String(arg);
             }
-            displaySlot(slotsById.get(id));
+            var slot = slotsById.get(id);
+            if (isSlot && slot !== arg) {
+                return;
+            }
+            if (rewardedSlots.has(slot)) {
+                if (rewardedSlots.get(slot) === "defined") {
+                    if (initialLoadDisabled) {
+                        rewardedSlots.set(slot, "held");
+                    } else {
+                        startRewardedFlow(slot);
+                    }
+                }
+                return;
+            }
+            displaySlot(slot);
         };
         googletag.enableServices = noopFunc;
+        googletag.enums = {
+            OutOfPageFormat: createEnum({
+                REWARDED: REWARDED,
+                TOP_ANCHOR: 2,
+                BOTTOM_ANCHOR: 3,
+                INTERSTITIAL: 5,
+                GAME_MANUAL_INTERSTITIAL: 7,
+                LEFT_SIDE_RAIL: 8,
+                RIGHT_SIDE_RAIL: 9,
+                AD_INTENTS: 6,
+                CONTENT_OVERLAY: 10,
+                MANAGED_REWARDED: 13
+            }),
+            TrafficSource: createEnum({
+                PURCHASED: 1,
+                ORGANIC: 2
+            }),
+            TagForAgeTreatment: createEnum({
+                UNSPECIFIED: 0,
+                CHILD: 1,
+                TEEN: 2
+            })
+        };
         googletag.getConfig = function(keys) {
             var configKeys = Array.isArray(keys) ? keys : [ keys ];
             var googleTagServicesConfig = {};
@@ -473,8 +662,13 @@
     function noopStr() {
         return "";
     }
-    function trueFunc() {
-        return !0;
+    function runProtected(t, n, c) {
+        if ("function" == typeof t) {
+            var e = arguments.length > 2 ? c : null;
+            try {
+                t.apply(e, n);
+            } catch (t) {}
+        }
     }
     const updatedArgs = args ? [].concat(source).concat(args) : [ source ];
     try {
